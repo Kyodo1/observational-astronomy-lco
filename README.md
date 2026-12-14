@@ -32,4 +32,4 @@ jupyter notebook
 
 ## Autor
 
-Sebastián Segura Alarcón — Licenciado en Astronomía, Universidad de Concepción.
+Sebastián Segura Alarcón — Astrónomo, Universidad de Concepción.
